@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free Australian Public Holidays Calendar for 2025 and 2026. View national and state-specific public holidays, long weekends, next holiday countdown for all Australian states and territories.">
+    <meta name="keywords" content="Australian public holidays, national holidays, state holidays, bank holidays, long weekends, penalty rates, Australia Day, ANZAC Day, Queen's Birthday, Christmas, Boxing Day, Good Friday, Easter, holiday calendar 2025, holiday calendar 2026">
+    <meta name="author" content="DarnOsint">
+    <title>Australian Public Holidays Calendar 2025-2026 | National & State Holiday Dates</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Australian Public Holidays Calendar</h1>
+        <p class="subtitle">National & State Holidays for 2025-2026</p>
+    </header>
+
+    <main>
+        <section class="controls">
+            <div class="control-group">
+                <label for="state-select">State / Territory</label>
+                <select id="state-select">
+                    <option value="ALL">All States</option>
+                    <option value="ACT">ACT</option>
+                    <option value="NSW">NSW</option>
+                    <option value="VIC">VIC</option>
+                    <option value="QLD">QLD</option>
+                    <option value="SA">SA</option>
+                    <option value="WA">WA</option>
+                    <option value="TAS">TAS</option>
+                    <option value="NT">NT</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="year-select">Year</label>
+                <select id="year-select">
+                    <option value="2025">2025</option>
+                    <option value="2026">2026</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="countdown-section" id="countdown-section">
+            <h2>Next Public Holiday</h2>
+            <div id="next-holiday-info" class="next-holiday-info"></div>
+            <div id="countdown-timer" class="countdown-timer"></div>
+        </section>
+
+        <section class="holidays-section">
+            <h2>Public Holidays <span id="holidays-heading-detail"></span></h2>
+            <div id="holidays-list" class="holidays-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 DarnOsint &middot; <a href="https://github.com/DarnOsint/australia-public-holidays-calendar" target="_blank" rel="noopener">GitHub</a> &middot; MIT License</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

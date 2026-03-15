@@ -1,0 +1,319 @@
+/* ===== Reset & Base ===== */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== Header ===== */
+header {
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+    background: linear-gradient(135deg, #161b22 0%, #0d1117 100%);
+    border-bottom: 1px solid #21262d;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: #58a6ff;
+    margin-bottom: 0.25rem;
+}
+
+header .subtitle {
+    color: #8b949e;
+    font-size: 1rem;
+}
+
+/* ===== Main ===== */
+main {
+    flex: 1;
+    max-width: 860px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+/* ===== Controls ===== */
+.controls {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.control-group label {
+    font-size: 0.85rem;
+    color: #8b949e;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+select {
+    background-color: #161b22;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 0.5rem 2rem 0.5rem 0.75rem;
+    font-size: 1rem;
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%238b949e' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.6rem center;
+    min-width: 160px;
+}
+
+select:hover {
+    border-color: #58a6ff;
+}
+
+select:focus {
+    outline: none;
+    border-color: #58a6ff;
+    box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.15);
+}
+
+/* ===== Countdown Section ===== */
+.countdown-section {
+    background-color: #161b22;
+    border: 1px solid #21262d;
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.countdown-section h2 {
+    font-size: 1rem;
+    color: #8b949e;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.75rem;
+}
+
+.next-holiday-info {
+    margin-bottom: 1rem;
+}
+
+.next-holiday-info .holiday-name {
+    font-size: 1.4rem;
+    color: #58a6ff;
+    font-weight: 700;
+}
+
+.next-holiday-info .holiday-date {
+    font-size: 0.95rem;
+    color: #8b949e;
+    margin-top: 0.2rem;
+}
+
+.countdown-timer {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.countdown-timer .unit {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    min-width: 70px;
+}
+
+.countdown-timer .unit .number {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #f0f6fc;
+    display: block;
+}
+
+.countdown-timer .unit .label {
+    font-size: 0.7rem;
+    color: #8b949e;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ===== Holidays List ===== */
+.holidays-section h2 {
+    font-size: 1.2rem;
+    color: #c9d1d9;
+    margin-bottom: 1rem;
+}
+
+.holidays-section h2 span {
+    color: #8b949e;
+    font-weight: 400;
+}
+
+.holidays-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.holiday-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: #161b22;
+    border: 1px solid #21262d;
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+    transition: border-color 0.2s;
+}
+
+.holiday-card:hover {
+    border-color: #30363d;
+}
+
+.holiday-card.past {
+    opacity: 0.45;
+}
+
+.holiday-card .date-badge {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 0.4rem 0.6rem;
+    text-align: center;
+    min-width: 60px;
+    flex-shrink: 0;
+}
+
+.holiday-card .date-badge .month {
+    font-size: 0.65rem;
+    color: #58a6ff;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    display: block;
+}
+
+.holiday-card .date-badge .day {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #f0f6fc;
+    display: block;
+    line-height: 1.2;
+}
+
+.holiday-card .holiday-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.holiday-card .holiday-details .name {
+    font-weight: 600;
+    color: #c9d1d9;
+    font-size: 0.95rem;
+}
+
+.holiday-card .holiday-details .day-of-week {
+    font-size: 0.8rem;
+    color: #8b949e;
+}
+
+.holiday-card .tags {
+    display: flex;
+    gap: 0.4rem;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.tag {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+}
+
+.tag.national {
+    background-color: rgba(56, 139, 253, 0.15);
+    color: #58a6ff;
+    border: 1px solid rgba(56, 139, 253, 0.3);
+}
+
+.tag.state {
+    background-color: rgba(163, 113, 247, 0.15);
+    color: #a371f7;
+    border: 1px solid rgba(163, 113, 247, 0.3);
+}
+
+.tag.long-weekend {
+    background-color: rgba(57, 211, 83, 0.15);
+    color: #3fb950;
+    border: 1px solid rgba(57, 211, 83, 0.3);
+}
+
+/* ===== Footer ===== */
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    border-top: 1px solid #21262d;
+    color: #8b949e;
+    font-size: 0.85rem;
+}
+
+footer a {
+    color: #58a6ff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.3rem;
+    }
+
+    .holiday-card {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .holiday-card .tags {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .countdown-timer .unit {
+        min-width: 58px;
+        padding: 0.5rem 0.6rem;
+    }
+
+    .countdown-timer .unit .number {
+        font-size: 1.3rem;
+    }
+
+    select {
+        min-width: 140px;
+    }
+}
